@@ -23,7 +23,7 @@ public class UserController {
         return "Ok You Passed";
     }
 
-    @PostMapping
+    @PostMapping("/register")
     public ResponseEntity<UserRegisterResponseDto> register(@RequestBody UserRegisterRequestDto userRegisterRequestDto) {
         UserRegisterResponseDto userRegisterResponseDto = authService.register(userRegisterRequestDto);
         return ResponseEntity.ok(userRegisterResponseDto);
