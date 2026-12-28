@@ -9,5 +9,5 @@ import lombok.extern.jackson.Jacksonized;
 @AllArgsConstructor
 @NoArgsConstructor
 public class UserRegisterResponseDto {
-    private String username;
+    private String userName;
 }

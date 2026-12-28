@@ -9,6 +9,6 @@ import lombok.extern.jackson.Jacksonized;
 @NoArgsConstructor
 @AllArgsConstructor
 public class UserRegisterRequestDto {
-        private String username;
+        private String userName;
         private String password;
 }
